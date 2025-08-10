@@ -21,7 +21,9 @@ ChatBot/
 │   ├── extraction_text.py       # Script principal d'extraction
 │   ├── filtre_francais.py      # Script de filtrage des caractères arabes
 │   └── pdf/                     # Dossiers PDF organisés par catégories
-├── requirements.txt             # Dépendances Python
+├── requirements.txt             # Toutes les dépendances Python
+├── requirements-minimal.txt     # Dépendances minimales essentielles
+├── install.py                   # Script d'installation automatique
 └── README.md                   # Ce fichier
 ```
 
@@ -58,18 +60,36 @@ Téléchargez et placez les fichiers suivants dans le dossier `tessdata` de Tess
 
 ## Installation
 
+### Option 1 : Installation automatique (Recommandée)
+
+```bash
+# Cloner le repository
+git clone https://github.com/PyQuar/ChatBot.git
+cd ChatBot
+
+# Lancer le script d'installation automatique
+python install.py
+```
+
+### Option 2 : Installation manuelle
+
 1. **Cloner le repository**
 ```bash
-git clone <URL_DU_REPO>
+git clone https://github.com/PyQuar/ChatBot.git
 cd ChatBot
 ```
 
-2. **Installer les dépendances Python**
+2. **Installer les dépendances minimales**
+```bash
+pip install -r requirements-minimal.txt
+```
+
+3. **Installer toutes les dépendances (optionnel)**
 ```bash
 pip install -r requirements.txt
 ```
 
-3. **Vérifier l'installation de Tesseract**
+4. **Vérifier l'installation de Tesseract**
 ```bash
 tesseract --version
 ```
@@ -117,9 +137,32 @@ Ce script va :
 | `taille_fichier_mb` | Taille du fichier en MB |
 | `texte` | Texte extrait du PDF |
 
-## Configuration
+## Fichiers de Requirements
 
-### Chemins Tesseract
+### requirements-minimal.txt
+Contient uniquement les packages essentiels pour le fonctionnement de base :
+- **PyMuPDF** : Extraction de texte PDF
+- **pytesseract** : Interface OCR
+- **Pillow** : Traitement d'images
+- **pandas** : Manipulation de données
+- **pathlib2** : Gestion des chemins
+- **regex** : Expressions régulières
+
+### requirements.txt
+Contient tous les packages, y compris :
+- Packages de développement et tests
+- Outils de documentation
+- Linting et formatage de code
+- Packages de sécurité et optimisation
+
+### install.py
+Script d'installation automatique qui :
+- Vérifie la version Python
+- Détecte l'installation de Tesseract
+- Installe les packages automatiquement
+- Crée les dossiers nécessaires
+
+## Configuration
 
 Si Tesseract n'est pas dans votre PATH, modifiez le chemin dans `src/extraction_text.py` :
 

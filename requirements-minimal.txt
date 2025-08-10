@@ -1,0 +1,18 @@
+# ChatBot - Packages essentiels minimaux
+# Installez ces packages pour le fonctionnement de base
+
+# === EXTRACTION PDF ===
+PyMuPDF==1.23.8          # Extraction de texte et conversion PDF vers image
+
+# === OCR (Reconnaissance Optique de Caractères) ===
+pytesseract==0.3.10       # Interface Python pour Tesseract OCR
+Pillow==10.1.0            # Traitement d'images (PIL)
+
+# === MANIPULATION DE DONNÉES ===
+pandas==2.1.4             # Manipulation et export CSV
+
+# === UTILITAIRES ===
+pathlib2==2.3.7           # Manipulation de chemins (compatibilité)
+
+# === TRAITEMENT DE TEXTE ===
+regex==2023.10.3          # Expressions régulières avancées
