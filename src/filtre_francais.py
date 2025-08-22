@@ -12,9 +12,6 @@ def remove_arabic_characters(text):
     
     text = str(text)
     
-    # Supprimer tous les caractères arabes
-    # Les caractères arabes sont dans la plage Unicode U+0600-U+06FF
-    # et quelques autres plages pour les caractères arabes étendus
     arabic_pattern = r'[\u0600-\u06FF\u0750-\u077F\u08A0-\u08FF\uFB50-\uFDFF\uFE70-\uFEFF]'
     
     # Supprimer les caractères arabes

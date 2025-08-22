@@ -1,0 +1,22 @@
+# ChatBot - Packages essentiels minimaux
+# Installez ces packages un par un pour éviter les conflits
+
+# === PACKAGES DE BASE ===
+pandas==2.0.3
+numpy==1.24.3
+
+# === EMBEDDINGS ===
+sentence-transformers==2.2.2
+transformers==4.35.2
+torch==2.1.1
+
+# === BASE DE DONNÉES VECTORIELLE ===
+chromadb==0.4.15
+
+# === LOGGING ===
+loguru==0.7.2
+
+# === API (optionnel pour commencer) ===
+# fastapi==0.104.1
+# uvicorn[standard]==0.24.0
+
